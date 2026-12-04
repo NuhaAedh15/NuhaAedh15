@@ -29,17 +29,18 @@ Node.js · Express.js · MongoDB · Git · GitHub · REST APIs
 
 VS Code · Figma · Node-RED · Postman · Linux
 
-## 📂 Featured Projects
+##  Featured Projects
 
 | Project | Description |
 |---|---|
-| NAJEED | AI-powered drone-assisted emergency response prototype |
+| [NAJEED](https://github.com/NuhaAedh15/NAJEED-Drone-AI) | AI-powered drone-assisted emergency response |
 | MADAR | Intelligent parking management system |
-| Railway Management System | Full-stack railway management and passenger booking |
-| Cashback Rewards Optimizer | Dynamic programming and brute-force optimization |
-| HealthScript Compiler | Custom programming language and compiler |
-| TCP Error Detection | Client-server communication and error detection |
-| Help Desk Database | Relational database management system |
+| [Railway Management System](https://github.com/NuhaAedh15/Train-Schedule-Management-System) | Full-stack railway management and passenger booking |
+| [Cashback Rewards Optimizer](https://github.com/NuhaAedh15/Cashback-Rewards-Optimizer) | Dynamic programming and brute-force optimization |
+| [HealthScript Compiler](https://github.com/NuhaAedh15/HealthScript-Compiler) | Custom programming language and compiler |
+| [TCP Error Detection](https://github.com/NuhaAedh15/TCP-Client-Server-Error-Detection) | Networking and error detection |
+| [Help Desk Database](https://github.com/NuhaAedh15/Help-Desk-Database-System) | Relational database management |
+
 
 ##  Research Interests
 
