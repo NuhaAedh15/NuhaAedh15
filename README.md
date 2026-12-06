@@ -2,7 +2,7 @@
 
 ### Computer Science Student | AI, Computer Vision & Autonomous Systems
 
-I'm a final-year Computer Science student at Imam Mohammad Ibn Saud Islamic University, passionate about developing intelligent systems for real-world applications in aerospace, defense, robotics, and autonomous technologies.
+I'm a final-year Computer Science student, passionate about developing intelligent systems for real-world applications in aerospace, defense, robotics, and autonomous technologies.
 
 ## About Me
 
