@@ -4,14 +4,14 @@
 
 I'm a final-year Computer Science student, passionate about developing intelligent systems that solve real-world challenges.
 
-## 🚀 About Me
+## About Me
 
 - Former Lockheed Martin Intern
 - Tuwaiq Academy Drone Bootcamp participant
 - Interested in Artificial Intelligence, Computer Vision, UAVs, Aerospace and Defense Technology
 - Experienced in academic projects, hackathons and collaborative software development
 
-## 💻 Technical Skills
+## Technical Skills
 
 **Programming Languages**
 
@@ -34,8 +34,7 @@ VS Code · Figma · Node-RED · Postman · Linux
 | Project | Description |
 |---|---|
 | [NAJEED](https://github.com/NuhaAedh15/NAJEED-Drone-AI) | AI-powered drone-assisted emergency response |
-| MADAR | Intelligent parking management system |
-| [Railway Management System](https://github.com/NuhaAedh15/Train-Schedule-Management-System) | Full-stack railway management and passenger booking |
+| MADAR | AI-powered smart parking system featuring license plate recognition, real-time monitoring, and intelligent parking management for Expo 2030 || [Railway Management System](https://github.com/NuhaAedh15/Train-Schedule-Management-System) | Full-stack railway management and passenger booking |
 | [Cashback Rewards Optimizer](https://github.com/NuhaAedh15/Cashback-Rewards-Optimizer) | Dynamic programming and brute-force optimization |
 | [HealthScript Compiler](https://github.com/NuhaAedh15/HealthScript-Compiler) | Custom programming language and compiler |
 | [TCP Error Detection](https://github.com/NuhaAedh15/TCP-Client-Server-Error-Detection) | Networking and error detection |
