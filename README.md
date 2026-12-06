@@ -1,33 +1,43 @@
 # Hi, I'm Nuha Alrubayyi 👋
 
-### Computer Science Student | AI & Aerospace Technology Enthusiast
+### Computer Science Student | AI, Computer Vision & Autonomous Systems
 
-I'm a final-year Computer Science student, passionate about developing intelligent systems that solve real-world challenges.
+I'm a final-year Computer Science student at Imam Mohammad Ibn Saud Islamic University, passionate about developing intelligent systems for real-world applications in aerospace, defense, robotics, and autonomous technologies.
 
 ## About Me
 
-- Former Lockheed Martin Intern
-- Tuwaiq Academy Drone Bootcamp participant
-- Interested in Artificial Intelligence, Computer Vision, UAVs, Aerospace and Defense Technology
-- Experienced in academic projects, hackathons and collaborative software development
+- Former Lockheed Martin Intern — AI-based aircraft inspection and computer vision.
+- Tuwaiq Academy Drone Bootcamp graduate.
+- Misk Hackathon participant — intelligent parking and smart mobility solutions.
+- Hands-on experience in UAV simulation, computer vision, and intelligent monitoring systems.
+- Interested in aerospace, defense technology, and applied artificial intelligence.
 
 ## Technical Skills
 
 **Programming Languages**
 
-Python · Java · JavaScript · SQL · MATLAB · HTML · CSS
+Python · Java · JavaScript · SQL · MATLAB
 
-**Artificial Intelligence & Robotics**
+**Artificial Intelligence & Computer Vision**
 
-Computer Vision · YOLO · PX4 · MAVSDK · Gazebo · QGroundControl · Simulink
+YOLO · Object Detection · Image Processing · Pose Estimation · OCR · Alpha-Beta Pruning · Monte Carlo Tree Search
+
+**Robotics & Autonomous Systems**
+
+PX4 · MAVSDK · Gazebo · QGroundControl · Simulink
 
 **Software Development & Databases**
 
-Node.js · Express.js · MongoDB · Git · GitHub · REST APIs
+HTML · CSS · Node.js · Express.js · MongoDB · Supabase · REST APIs
+
+**IoT & Communication**
+
+Node-RED · MQTT · Sensor Monitoring · Real-Time Dashboards
 
 **Tools & Platforms**
 
-VS Code · Figma · Node-RED · Postman · Linux
+Git · GitHub · VS Code · Figma · Postman · Thunder Client · Linux · Jupyter Notebook
+
 
 ##  Featured Projects
 
