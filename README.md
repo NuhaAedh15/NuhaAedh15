@@ -49,7 +49,7 @@ These repositories include academic and team projects; individual contributions,
 
 ## Education & Interests
 
-**B.Sc. Computer Science (in progress)** — Imam Mohammad Ibn Saud Islamic University (IMSIU)
+**B.Sc. Computer Science (in progress)** (IMSIU)
 
 Research interests: applied AI, aerospace technology, autonomous systems, intelligent inspection and computer vision.
 
